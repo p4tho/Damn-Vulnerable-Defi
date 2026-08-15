@@ -3,6 +3,8 @@ cache/
 out/
 
 # Commonly ignored directories
+lib/
+node_modules/
 .logs/
 .ignore/
 .github/
